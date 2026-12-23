@@ -1,0 +1,10 @@
+.footer {
+  background: #fff;
+  text-align: center;
+  padding: 1.3rem 0;
+  color: #888;
+  font-size: 1rem;
+  border-top: 1px solid #eee;
+  font-family: 'Roboto', 'Montserrat', sans-serif;
+  margin-top: 2rem;
+}

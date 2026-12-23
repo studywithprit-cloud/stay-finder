@@ -1,0 +1,52 @@
+body {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+main {
+  padding-bottom: 2rem;
+}
+.banner {
+  background: linear-gradient(90deg, #ff5a5f 0%, #ffb400 100%);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  margin-bottom: 2rem;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 4px 24px rgba(255,90,95,0.07);
+}
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.7rem;
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+}
+.banner p {
+  font-size: 1.2rem;
+  font-family: 'Roboto', 'Montserrat', sans-serif;
+}
+.app__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+@media (max-width: 900px) {
+  .app__cards {
+    gap: 1.2rem;
+  }
+}
+@media (max-width: 600px) {
+  .banner h1 {
+    font-size: 1.5rem;
+  }
+  .app__cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0.5rem;
+  }
+}

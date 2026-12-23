@@ -1,0 +1,16 @@
+.App {
+  font-family: 'Inter', 'Arial', sans-serif;
+  background: #fafafa;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 0 40px 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 36px auto;
+  max-width: 1200px;
+  gap: 0;
+}
