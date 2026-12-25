@@ -4,7 +4,7 @@ import "./Footer.css";
 function Footer() {
   return (
     <footer className="footer">
-      <p>© {new Date().getFullYear()} Airbnb Clone by EaterJuiceniga. Not affiliated with Airbnb.</p>
+      <p>© {new Date().getFullYear()} Stay Finder · Sample listings only. No bookings or payments.</p>
     </footer>
   );
 }

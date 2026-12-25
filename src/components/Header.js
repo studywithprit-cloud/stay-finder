@@ -5,12 +5,10 @@ function Header() {
   return (
     <header className="header">
       <div className="header__logo">
-        <span role="img" aria-label="home">🏠</span> Airbnb Clone
+        <span role="img" aria-label="home">🏠</span> Stay Finder
       </div>
       <nav className="header__nav">
         <a href="#explore">Explore</a>
-        <a href="#become-host">Become a Host</a>
-        <a href="#login">Login</a>
       </nav>
     </header>
   );
